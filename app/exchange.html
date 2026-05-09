@@ -1,0 +1,29 @@
+<html>
+<head>
+    <script src="/store.js"></script>
+</head>
+<body>
+    <h2>Store Site</h2>
+    <div id="user-info">Not logged in</div>
+    <hr>
+    <div>
+        <a href="login.html">Login</a> |
+        <a href="register.html">Register</a> |
+        <a href="accounts.html">Accounts</a> |
+        Exchange |
+        <a href="javascript:logout();">Logout</a>
+    </div>
+    <div>
+        <h3>Exchange</h3>
+        <label for="from">From:</label><br>
+        <input type="text" id="from" name="from" value="USD" maxlength="3"><br>
+        <label for="to">To:</label><br>
+        <input type="text" id="to" name="to" value="BRL" maxlength="3"><br><br>
+        <input type="button" value="Get Exchange Rate" onclick="javascript:loadExchange();">
+        <p id="exchange-result"></p>
+    </div>
+    <script>
+        whoiam();
+    </script>
+</body>
+</html>
